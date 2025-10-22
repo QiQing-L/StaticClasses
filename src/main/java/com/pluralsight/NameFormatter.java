@@ -7,6 +7,8 @@ public class NameFormatter {
     //Mel B Johnson, PhD
     //Mel Johnson
 
+    private NameFormatter() { }
+
     public static String format(String firstName, String lastName){
 
     }
