@@ -20,16 +20,16 @@ public class Main {
             System.out.println("Enter your name below. \n" +
                     "Examples of prefix: Prefix: Mr., Mrs., Miss., Dr. etc\n" +
                     "Examples of suffix: Suffix: PhD, Jr, III etc\n" +
-                    "'*' must fill slot.");
+                    "'*' must fill slot. \n");
             System.out.print("Prefix: ");
             prefix = scanner.nextLine().trim();
-            System.out.println("*First name: ");
+            System.out.print("*First name: ");
             firstName = scanner.nextLine().trim();
-            System.out.println("Middle name: ");
+            System.out.print("Middle name: ");
             middleName = scanner.nextLine().trim();
-            System.out.println("*Last name: ");
+            System.out.print("*Last name: ");
             lastName = scanner.nextLine().trim();
-            System.out.println("Suffix: ");
+            System.out.print("Suffix: ");
             suffix = scanner.nextLine().trim();
 
             if (firstName.equalsIgnoreCase("") || lastName.equalsIgnoreCase("")){
@@ -39,16 +39,13 @@ public class Main {
             }
         }
 
-        fullName.append(prefix);
-        fullName.append(firstName);
-        fullName.append(middleName);
-        fullName.append(lastName);
-        fullName.append(suffix);
+        fullName.append(prefix).append(" ");
+        fullName.append(firstName).append(" ");
+        fullName.append(middleName).append(" ");
+        fullName.append(lastName).append(" ");
+        fullName.append(suffix).append(" ");
 
         System.out.println(fullName);
-
-
-
 
 
 

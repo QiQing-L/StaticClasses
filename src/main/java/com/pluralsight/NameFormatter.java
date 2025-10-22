@@ -7,16 +7,12 @@ public class NameFormatter {
     //Mel B Johnson, PhD
     //Mel Johnson
 
-    public static String format(String firstName,
-                                String lastName){
+    public static String format(String firstName, String lastName){
 
     }
 
-    public static String format(String prefix,
-                                String firstName,
-                                String middleName,
-                                String lastName,
-                                String suffix){
+    public static String format(String prefix, String firstName, String middleName, String lastName, String suffix){
+
 
     }
 
