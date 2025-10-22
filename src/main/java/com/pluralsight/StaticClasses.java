@@ -2,7 +2,7 @@ package com.pluralsight;
 
 import java.util.Scanner;
 
-public class Main {
+public class StaticClasses {
     public static void main(String[] args) {
         String lastName ="";
         String prefix = "";
